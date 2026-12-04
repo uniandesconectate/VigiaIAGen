@@ -1,0 +1,727 @@
+<title>Vigía IA Gen — Boletín de noviembre y diciembre</title>
+<style>
+:root{--navy:#0B1B3A;--teal:#12A594;--teal2:#0E8074;--paper:#F4F6F8;--line:#E3E8EE;--muted:#5B6B82;--ink:#14213D}
+*{box-sizing:border-box}
+html,body{margin:0;background:#F4F6F8;color:#14213D;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;line-height:1.5}
+.page{max-width:1180px;margin:0 auto;padding:24px 16px 40px;background:#F4F6F8}
+a{color:#0E8074}
+header{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:#0B1B3A;color:#fff;border-radius:14px;padding:24px 28px;margin-bottom:20px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand-mark{width:60px;height:60px}
+.brand h1{margin:0;font-size:30px;letter-spacing:.14em;font-weight:800;line-height:1.05;color:#fff}
+.brand h1 span{display:block;color:#12A594;font-size:20px;letter-spacing:.3em}
+.header-right{text-align:right;max-width:520px}
+.pill{display:inline-block;background:#12A594;color:#fff;font-weight:700;font-size:12px;letter-spacing:.12em;padding:5px 12px;border-radius:999px}
+.header-right h2{margin:10px 0 4px;font-size:24px;color:#fff}
+.header-right p{margin:0;color:#C9D4E5;font-size:14px}
+.section-title{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:15px;letter-spacing:.08em;padding:11px 18px;border-radius:10px;margin:28px 0 12px}
+.section-title .dot{width:9px;height:9px;border-radius:50%;background:#fff;opacity:.85}
+.intro{margin:0 0 12px;color:#5B6B82;font-size:14px}
+.compare,.events{background:#fff;border:1px solid #E3E8EE;border-radius:12px;padding:18px 18px 8px;margin-bottom:12px}
+.sub{margin:18px 0 10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#0B1B3A;border-bottom:2px solid #12A594;padding-bottom:4px;display:inline-block}
+.compare .sub:first-of-type{margin-top:4px}
+.matrix-wrap,.table-wrap{overflow-x:auto;border:1px solid #E3E8EE;border-radius:10px;background:#fff}
+.matrix{border-collapse:separate;border-spacing:0;width:100%;min-width:900px;font-size:13px}
+.matrix th,.matrix td{padding:9px 10px;border-bottom:1px solid #E3E8EE;background:#fff;vertical-align:middle}
+.matrix thead th{background:#0B1B3A;color:#fff;font-size:12px;text-align:center;font-weight:600}
+.matrix thead .uni-h,.matrix thead .hl-h{text-align:left}
+.matrix .uni{position:sticky;left:0;text-align:left;min-width:170px;border-right:1px solid #E3E8EE;z-index:1;background:#fff}
+.matrix thead .uni-h{position:sticky;left:0;z-index:2;background:#0B1B3A}
+.matrix .uni a{font-weight:700;color:#0B1B3A;text-decoration:none;display:block}
+.matrix .uni a:hover{text-decoration:underline}
+.matrix .lvl{display:block;font-size:11px;color:#5B6B82;font-weight:400}
+.matrix .mk{text-align:center;width:104px}
+.mk .dot{display:inline-block;width:16px;height:16px;border-radius:50%;vertical-align:middle}
+.mk.y .dot{background:#12A594}
+.mk.p .dot{background:linear-gradient(90deg,#12A594 50%,#fff 50%);border:2px solid #12A594}
+.mk.n .dot{width:6px;height:6px;background:#B8C2D0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.matrix .hl{font-size:12.5px;color:#14213D;min-width:260px}
+.matrix tfoot th,.matrix tfoot td{background:#EAF7F5;font-weight:700;color:#0E8074;text-align:center;border-bottom:0}
+.matrix tfoot th{text-align:left}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin:10px 0 4px;font-size:12px;color:#5B6B82}
+.key{display:inline-flex;align-items:center;gap:6px}
+.dot-k{display:inline-block;width:12px;height:12px;border-radius:50%}
+.dot-k.y{background:#12A594}
+.dot-k.p{background:linear-gradient(90deg,#12A594 50%,#fff 50%);border:2px solid #12A594}
+.dot-k.n{width:6px;height:6px;background:#B8C2D0}
+.trends{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:6px}
+.trend{background:#F4F6F8;border-left:4px solid #12A594;border-radius:8px;padding:10px 14px;font-size:13.5px}
+.trend strong{color:#0B1B3A}
+.findings{display:flex;flex-direction:column;gap:12px}
+.finding{display:grid;grid-template-columns:74px 1fr 230px 130px;gap:18px;background:#fff;border:1px solid #E3E8EE;border-radius:12px;padding:16px 18px;align-items:start}
+.finding-icon{width:56px;height:56px;border-radius:14px;color:#fff;display:flex;align-items:center;justify-content:center}
+.finding-icon svg{width:28px;height:28px}
+.finding h3{margin:0 0 6px;font-size:16px;line-height:1.3;color:#0B1B3A}
+.finding h3 a{color:#0B1B3A;text-decoration:none}
+.finding h3 a:hover{text-decoration:underline}
+.num-badge{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;border-radius:8px;color:#fff;font-size:13px;font-weight:700;margin-right:8px;padding:0 6px;vertical-align:middle}
+.chips{margin:0 0 6px}
+.chip{display:inline-block;background:#EAF7F5;color:#0E8074;font-size:11.5px;font-weight:700;padding:2px 10px;border-radius:999px}
+.resumen-list{margin:0 0 8px;padding-left:18px;font-size:13.5px}
+.resumen-list li{margin-bottom:4px}
+.relevancia{margin:0;font-size:13.5px;background:#F4F6F8;border-radius:8px;padding:8px 12px}
+.meta{font-size:12.5px;color:#5B6B82;display:flex;flex-direction:column;gap:6px;border-left:1px solid #E3E8EE;padding-left:14px}
+.meta b{color:#0B1B3A}
+.qr-box{text-align:center}
+.qr-img{width:88px;height:88px;image-rendering:pixelated;border:1px solid #E3E8EE;border-radius:6px}
+.qr-link{display:block;font-size:10px;color:#5B6B82;word-break:break-all;margin-top:4px;text-decoration:none}
+.ev-table{border-collapse:collapse;width:100%;min-width:860px;font-size:13px}
+.ev-table th,.ev-table td{padding:10px 12px;border-bottom:1px solid #E3E8EE;text-align:left;vertical-align:top;background:#fff}
+.ev-table thead th{background:#0B1B3A;color:#fff;font-size:12px}
+.ev-table .ev-group th{background:#EAF7F5;color:#0E8074;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.ev-date{white-space:nowrap;font-weight:600;color:#0B1B3A}
+.ev-org{color:#5B6B82;font-size:12px}
+.ev-note{font-size:11.5px;color:#5B6B82;word-break:break-all;margin-top:4px}
+.ev-reg a{font-weight:600}
+.footer{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;margin-top:28px}
+.footer>div{border-radius:12px;padding:18px}
+.ideas{background:#fff;border:1px solid #E3E8EE}
+.why{background:#0B1B3A;color:#fff}
+.cats{background:#fff;border:1px solid #E3E8EE}
+.footer h4{margin:0 0 10px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#0B1B3A}
+.idea-row{display:flex;gap:10px;align-items:flex-start;font-size:13px;margin-bottom:10px}
+.idea-row svg{width:20px;height:20px;flex:none;color:#12A594}
+.why p{margin:0 0 10px;font-size:13.5px;color:#DCE4F0}
+.why-cta{background:#12A594;color:#fff;font-weight:700;font-size:13px;border-radius:8px;padding:10px 12px}
+.cat-row{display:flex;align-items:center;gap:10px;font-size:12.5px;margin-bottom:7px}
+.cat-swatch{width:24px;height:24px;border-radius:7px;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.cat-swatch svg{width:14px;height:14px}
+.bottom-note{margin-top:18px;text-align:center;font-size:12px;color:#5B6B82}
+@media (max-width:900px){
+ header{padding:18px}.header-right{text-align:left}
+ .finding{grid-template-columns:56px 1fr;gap:12px}
+ .finding .meta{grid-column:1/-1;border-left:0;padding-left:0;border-top:1px solid #E3E8EE;padding-top:8px}
+ .finding .qr-box{grid-column:1/-1;text-align:left;display:flex;align-items:center;gap:10px}
+ .finding-icon{width:44px;height:44px}
+ .trends{grid-template-columns:1fr}
+ .footer{grid-template-columns:1fr}
+}
+
+</style>
+<div class="page">
+  <header>
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="32" cy="26" r="22" fill="#0B1B3A" stroke="#12A594" stroke-width="2"/>
+        <circle cx="32" cy="26" r="16" stroke="#12A594" stroke-width="1" opacity=".5"/>
+        <circle cx="32" cy="26" r="9" stroke="#12A594" stroke-width="1" opacity=".5"/>
+        <path d="M32 26 L32 12 A14 14 0 0 1 44 33 Z" fill="#12A594" opacity=".55"/>
+        <circle cx="32" cy="26" r="2.5" fill="#12A594"/>
+        <rect x="20" y="50" width="24" height="4" rx="2" fill="#0B1B3A"/>
+        <rect x="29" y="46" width="6" height="6" fill="#0B1B3A"/>
+      </svg>
+      <h1>VIGÍA<span>IA GEN</span></h1>
+    </div>
+    <div class="header-right">
+      <div class="pill">🔊 BOLETÍN MENSUAL</div>
+      <h2>Noviembre y diciembre de 2026</h2>
+      <p>Noticias, investigaciones y tendencias sobre inteligencia artificial en educación superior.</p>
+    </div>
+  </header>
+  <div class="section-title" style="background:#4F46E5"><span class="dot"></span> QUÉ ESTÁN HACIENDO LAS UNIVERSIDADES LÍDERES</div>
+  <div class="compare">
+    <p class="intro">Marcos de referencia, políticas e intervenciones curriculares adoptados en 2026 por universidades de primer nivel mundial y referentes de América Latina.</p>
+    <h4 class="sub">Comparación rápida</h4>
+      <div class="matrix-wrap" role="region" aria-label="Comparación entre universidades" tabindex="0">
+        <table class="matrix">
+          <thead><tr><th scope="col" class="uni-h">Universidad</th><th scope="col" class="mk-h">Reglas de uso o declaración</th><th scope="col" class="mk-h">Evaluación con componente sin IA</th><th scope="col" class="mk-h">Currículo o formación en IA</th><th scope="col" class="mk-h">Gobierno dedicado</th><th scope="col" class="mk-h">Herramientas y datos</th><th scope="col" class="hl-h">Qué destaca</th></tr></thead>
+          <tbody>
+        <tr>
+          <th scope="row" class="uni"><a href="#n1">MIT</a><span class="lvl">Institución</span></th><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td>
+          <td class="hl">Ocho principios; cada asignatura publica su política; comité permanente de IA</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n2">Stanford</a><span class="lvl">Programa (~15 departamentos)</span></th><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td>
+          <td class="hl">US$10 M para rediseñar carreras completas, con decisiones sobre dónde excluir la IA</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n3">Harvard</a><span class="lvl">Curso de primer año + marco</span></th><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td>
+          <td class="hl">Módulo obligatorio de IA en Expository Writing; matriz Compass por edades</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n4">Imperial College London</a><span class="lvl">Institución y curso</span></th><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td>
+          <td class="hl">Habilidades «AI-on / AI-off» por curso; lista pública de plataformas aprobadas</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n5">Cornell</a><span class="lvl">Investigación</span></th><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td>
+          <td class="hl">Política 1.8: IA en investigación, herramientas aprobadas y límites de datos</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n6">Brown</a><span class="lvl">Curso</span></th><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td>
+          <td class="hl">Cinco declaraciones modelo y generador de políticas (AI Policy Explorer)</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n7">Univ. Nacional de Seúl</a><span class="lvl">Pregrado completo</span></th><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk p"><span class="dot" aria-hidden="true"></span><span class="sr">En estudio</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td>
+          <td class="hl">Curso introductorio obligatorio de IA en evaluación; tres niveles</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n8">PUC Chile</a><span class="lvl">Institución</span></th><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td>
+          <td class="hl">Primera Vicerrectoría de Inteligencia Digital del país; IA transversal en el currículo</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n9">USP, Unicamp y Unesp</a><span class="lvl">Institución</span></th><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td>
+          <td class="hl">Declaración obligatoria de herramienta, versión, modelo y prompts; oficinas y observatorio</td>
+        </tr>
+        <tr>
+          <th scope="row" class="uni"><a href="#n10">Tec de Monterrey</a><span class="lvl">Programas</span></th><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk y"><span class="dot" aria-hidden="true"></span><span class="sr">Señalado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td><td class="mk n"><span class="dot" aria-hidden="true"></span><span class="sr">No reportado</span></td>
+          <td class="hl">Cuatro licenciaturas nuevas en inglés; rediseño de más de 44 programas</td>
+        </tr>
+          </tbody>
+          <tfoot><tr><th scope="row" class="uni">Lo señalan</th><td class="tot">6 de 10</td><td class="tot">3 de 10</td><td class="tot">5 de 10</td><td class="tot">3 de 10</td><td class="tot">2 de 10</td><td></td></tr></tfoot>
+        </table>
+      </div>
+      <p class="legend"><span class="key"><span class="dot-k y"></span> Señalado en el informe</span><span class="key"><span class="dot-k p"></span> En estudio o propuesta</span><span class="key"><span class="dot-k n"></span> No reportado en este informe (no implica que no exista)</span></p>
+    <h4 class="sub">Lo que se repite entre universidades</h4>
+    <div class="trends">
+        <div class="trend"><strong>Del curso al programa.</strong> Stanford financia rediseños de carreras completas, Imperial define habilidades &quot;AI-on&quot; y &quot;AI-off&quot; por curso, y Seúl y la PUC Chile avanzan hacia formación transversal en IA para todas las carreras.</div>
+        <div class="trend"><strong>Política por asignatura con justificación.</strong> MIT, Imperial, Brown y Unicamp piden que cada curso declare sus reglas de IA; Brown ofrece plantillas y un generador de políticas.</div>
+        <div class="trend"><strong>Declaración de uso cada vez más detallada.</strong> USP, Unicamp y Unesp piden indicar herramienta, versión, modelo, forma de uso y prompts.</div>
+        <div class="trend"><strong>Estructuras de gobierno dedicadas.</strong> La PUC Chile crea una Vicerrectoría de Inteligencia Digital, USP una oficina adscrita a la Rectoría y MIT propone un comité permanente con líderes de IA por escuela.</div>
+        <div class="trend"><strong>De la detección al diseño de evidencia.</strong> MIT, Imperial y el regulador inglés coinciden en que los detectores no son fiables y en que la evaluación debe incluir componentes orales, presenciales o de proceso.</div>
+        <div class="trend"><strong>La evidencia causal madura.</strong> El efecto depende del diseño pedagógico. La IA diseñada por el docente muestra ganancias (+0,32 DE), mientras que la que produce el trabajo reduce el aprendizaje.</div>
+        <div class="trend"><strong>Políticas separadas para investigación.</strong> Cornell regula datos y herramientas aprobadas para investigar con IA, aparte de las reglas de docencia.</div>
+    </div>
+    <h4 class="sub">Las diez notas</h4>
+  </div>
+  <div class="findings">
+    <div class="finding" id="n1">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">1</span><a href="https://aiandeducation.mit.edu/report/" target="_blank" rel="noopener">MIT publica el informe de su comité sobre IA en docencia, aprendizaje y formación en investigación</a></h3>
+        <div class="chips"><span class="chip">Ya reseñado en el Vigía de agosto</span></div>
+        <ul class="resumen-list">
+          <li>Ocho principios orientadores, entre ellos humildad, audacia, la humanidad primero y &quot;aumentar, no automatizar&quot;.</li>
+          <li>Pide repensar la evaluación: alejarse de trabajos fáciles de delegar (como tareas para la casa) y usar exámenes orales, portafolios y trabajo fuera de clase acompañado de conversación en el aula.</li>
+          <li>Cada asignatura debe publicar una política de uso de IA con su justificación; desaconseja depender de detectores y califica los navegadores bloqueados como poco fiables y percibidos como vigilancia.</li>
+          <li>Recomienda proteger el aprendizaje presencial y social, así como las experiencias de investigación con mentores.</li>
+          <li>Propone gobernanza permanente: comité estable de IA y educación, líderes de IA por escuela, AI Fellows, fondo de pilotos, formación, acceso equitativo a modelos, privacidad de datos y seguimiento de costos e impacto ambiental.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Es uno de los marcos institucionales más completos de 2026 y combina principios, evaluación, política por curso y gobernanza.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Marco de referencia institucional</div>
+        <div><b>Fuente:</b> Massachusetts Institute of Technology – Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training</div>
+        <div><b>Fecha:</b> Informe fechado el 13 de agosto de 2026 (divulgado el 25 de agosto)</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHwAAAB8AQAAAACDZekTAAABK0lEQVR4Xq1VQW7EQAzCUe/4B/n/s/ID8wIqZnvZ9rKympOTaAgG7JTxdul6vwc+eKCqUqOrlPKTI3+/Yg+nYHbKHYYKaI6AU35A/TePrzzQg8Zzn3cLjNeRxqOePQbjTHPcp1zwqGngxSB0MAsM2DEG459ygzGeQ4McgLPCMGk47ThYG4wvQTVggwKsjaawaXOIkOGKBxwRogTngK00ZabkuLLV44JUTZh1utnocWFuY1rRtN0bDAw9SZjBvR4mE9aTj50vZbEIKClLRDa+ZFpMxtkj6gLjUlM6E5N9tvLlNbeJ6cCZvxWPLHNOVrJCZYGBsceYsz9ml/Ury1xgN1HdKx6HOinjMT3PppdX+7qFxqBWWb/OMrduUAKXvVS10gpwB2ThS/3Df/8bQp25Lrbx7WsAAAAASUVORK5CYII=" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://aiandeducation.mit.edu/report/" target="_blank" rel="noopener">aiandeducation.mit.edu/report/</a>
+      </div>
+    </div>
+    <div class="finding" id="n2">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">2</span><a href="https://news.stanford.edu/stories/2026/11/provost-initiative-college-majors-ai" target="_blank" rel="noopener">Stanford destina 10 millones de dólares a rediseñar sus carreras de pregrado para la era de la IA</a></h3>
+        <ul class="resumen-list">
+          <li>Fondo de 10 millones de dólares para que cerca de 15 departamentos rediseñen sus carreras completas entre 2026-27 y 2028-29; subvenciones de 250.000 a 750.000 dólares por uno o dos años, con convocatoria trimestral.</li>
+          <li>El rediseño abarca desde los cursos introductorios hasta el proyecto final: qué deben aprender los estudiantes y cuándo excluir la IA.</li>
+          <li>Los departamentos pueden incorporar actividades en aula, exámenes orales o reestructurar la progresión hacia el proyecto final; no se trata solo de &quot;agregar IA&quot;.</li>
+          <li>Escala al nivel de departamento las semillas de 2026 para cursos individuales (12 proyectos financiados entre más de 60 propuestas).</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Pasa de la innovación curso por curso a rediseñar programas completos, con decisiones explícitas sobre dónde no usar IA.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Intervención curricular</div>
+        <div><b>Fuente:</b> Stanford University – Office of the Vice Provost for Undergraduate Education, Stanford Accelerator for Learning y AI Meets Education at Stanford (AIMES)</div>
+        <div><b>Fecha:</b> 20 de noviembre de 2026 (convocatoria desde el trimestre de invierno de 2027)</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJwAAACcAQAAAACiw//gAAABq0lEQVR4XrVXsXHEMAyDcumhDX7/sbwBOAFyoNIlKf6o2F9YvjdNgSBAL+PHUR8/7wFv3Ky1VlXttYC9V5bvPP7b2z9hFJcA7kdLWU5jQoIsGxBznd8b2/wTpXrVpl/P3ur/3IgJ7KfwkNh3YtLAw51kH7uXwzyXNnB2fI4shzFh20LKQ8Ls5TSmLHX1CXb5Oa47hIAoWyKFznmaZ4gpQ7TSpuKFvdtMmMAZPCHN8wyelmkw1+CFuitpImkmKhwQhnjm8VoIrMUSa9eY84GQkZGUJ5SC5pxvKSLpDhk85/x0eoeUZB8853V3J3oISjDMmtaod56WdPOzg09jfuKFwiZWq5IWoanHJTUSXaUQIL00zfMD2k+FSk8xXMXSVJPTj2yK2kztL+AZ8ojh0inUFX62uJntx40n5lxqaU+dDgZXvKP7yNH6UClo3uh3t2PkjDrFkIZad3wzXtS5tjxPY/Zch9eOsS+Gn7jBz57A0kWMiV6Ywc4gF0WKHDsTyXjvZ1Zspe++Bz3X5DN/fjdSrPOCv2cCCTmjn7HkK/7eVO8BLP2uC/6+/uG74wuGtV5DC/TeVQAAAABJRU5ErkJggg==" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://news.stanford.edu/stories/2026/11/provost-initiative-college-majors-ai" target="_blank" rel="noopener">news.stanford.edu/stories/2026/11/provost-initiative-college-majors-ai</a>
+      </div>
+    </div>
+    <div class="finding" id="n3">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">3</span><a href="https://www.thecrimson.com/article/2026/4/23/expository-writing-ai/" target="_blank" rel="noopener">Harvard hace obligatorio un módulo de IA para todos los estudiantes de primer año y lanza una matriz de orientación por edades</a></h3>
+        <ul class="resumen-list">
+          <li>Todos los estudiantes de primer año en Expository Writing deben completar un módulo de IA en tres partes: cómo funcionan los modelos de lenguaje, efectos de la IA en la educación, e impacto ambiental, privacidad, derechos de autor y desinformación (incluye lectura crítica de los términos de servicio de los chatbots).</li>
+          <li>El módulo no toma posición a favor o en contra: busca que los estudiantes tengan información para decidir; se revisa cada semestre porque los modelos cambian.</li>
+          <li>HGSE lanzó Compass Collaborative y la &quot;AI Guidance by Age Matrix&quot;, que sintetiza más de 5.000 investigaciones en 81 áreas del desarrollo, hasta la adultez.</li>
+          <li>Principio de la matriz: un uso de IA que acerca a la práctica de la habilidad o a relaciones humanas suele ser positivo; si aleja de ellas, conviene reconsiderarlo.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Combina una intervención curricular obligatoria y breve con un marco basado en evidencia para decidir usos.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Intervención curricular / Marco de referencia</div>
+        <div><b>Fuente:</b> Harvard College – Expository Writing Program (The Harvard Crimson); Harvard Graduate School of Education</div>
+        <div><b>Fecha:</b> Módulo obligatorio desde el semestre de primavera de 2026; matriz Compass: 10 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJwAAACcAQAAAACiw//gAAABtklEQVR4XrWXQW7rQAxDqSJ7zg18/2P5BtQJ+EEFRRftJpC/AyMZA5ZpSnqalPHr6K/f14APLnZVNfqcOl2FLD+5/a+nv2A0CiL6uDHLDyT9/UZdAHEdgOf0LJcxX3kQ230KbL4fu4w5t7cBgfrO1zImZMsSAZP5bWkZs3Si8efIchkTzkEyMvP6ttcxx0TTkCiR0l6nIBKSqbEU5FbnC0RTOBbAgs69riWIikIm6fFAD+RImDdHfMyXua4laEqSo5MAxQfynkzT6fmp08hd1ucrgYSGCz4CLlz3MiYE50y95yPv6/NFtg/KHdjhClC2nE/75Ey6R6y19jN2UvqmkxJ2myM4DU+LCOXSn/taMtLug88QPxx5QCeH8VGM+MoHuGSk0QP5+BAjHtCZtJOp0el3P6FzlIYf5jB5n6MQeQyNo2HUnnVfAzvwvjJFfPMC97M4JjIwVspowLRlyAzKtPrkHzF2G3P2dXESQB2rM5SWOr+Sc7AaRaFOvN3HzEbuZlB/OlEf2oPhunF3YGK5763OmZd+F6YDk7B+6ed7X5etzYzQR2r+PSunKYOS6fytzvoP/zv+AUofUBVOyu2vAAAAAElFTkSuQmCC" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.thecrimson.com/article/2026/4/23/expository-writing-ai/" target="_blank" rel="noopener">www.thecrimson.com/article/2026/4/23/expository-writing-ai/</a>
+      </div>
+    </div>
+    <div class="finding" id="n4">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">4</span><a href="https://www.imperial.ac.uk/media/imperial-college/about/leadership-and-strategy/vp-education/public/Vision-for-Education-in-the-Age-of-AI-26-06-2026.pdf" target="_blank" rel="noopener">Imperial College London publica su &quot;Visión para la educación en la era de la IA&quot;</a></h3>
+        <ul class="resumen-list">
+          <li>Cada curso definirá qué habilidades se desarrollan sin IA (&quot;AI-off&quot;) y cuáles con IA desde el inicio (&quot;AI-on&quot;), según la disciplina; habrá un marco de &quot;modos de aprendizaje con IA&quot; y una revisión curricular.</li>
+          <li>Todo curso declarará sus expectativas de IA en materiales y enunciados de evaluación; la evaluación verificará comprensión propia mediante proceso, reflexión, componentes orales o presenciales.</li>
+          <li>La integridad se apoyará en reglas claras y diseño, no en vigilancia; reconoce que la detección automática no es fiable.</li>
+          <li>Programa estructurado de alfabetización en IA para todos los estudiantes y el personal, sensible a cada disciplina; formación por roles con tiempo protegido y figuras de &quot;embajadores&quot;.</li>
+          <li>Lista pública de plataformas de IA aprobadas con criterios de privacidad, seguridad, accesibilidad, propiedad intelectual, sostenibilidad y valor educativo; horizonte de 3 a 5 años con revisión anual.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Marco operativo que traduce principios en decisiones por curso (AI-on / AI-off) y en una hoja de ruta medible.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Marco de referencia institucional</div>
+        <div><b>Fuente:</b> Imperial College London – Vice-Provost (Education)</div>
+        <div><b>Fecha:</b> 26 de junio de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMwAAADMAQAAAAAXWXFfAAACuklEQVR4Xr2Ywa0jMQxDqeDf5Q6m/7KmA6kCLR6dw17+ZWHvBEgmDjAKJYqiHaNfrv789ov0jz91RGitkGKFViyt1V78xwf+/g9VMzU5qUqVsoyTxToe66MOdfdb651HrZ4ZsXge148hT6hG630qsiLTixdwcUXm0+rVTR5Vt2LlSFV61Zp6JlotLx7HFbX0xfH3xeLxWJqZKWVmZU2VajJZmwuxqqTh5SJNfVOqC7E+WjnKqF45lSQvM2Hl+XppaqhXAqhKM+QSoBdyODy+XC+6eKoG8bgR66NEIyD6G6GJB2lUxtzI4RSEAFlCkAIgQG/k0GoL70dZfKnKoXjn+6uGhgIbH0VnJRW7oPOaSZE8N3Im6jRKgl3AxdDK7/NdN4vhFd0wLrcUKrXrRR5v1GvSlUoYwbuJUSxfyOEe+eDhxnPSxbsRCzRpfbdCoRkI/w1uWN95yy30limk/wIuOEf2yJtvwMnt+VgfVTUUfLJXa2Q9bMU6r4ef1sLMLPWzx5emVpLL8zyEEpSoduWYk6bmjXpZ2ZmPTM2ibttuXOBhzFLnq0V7PQDqpdR7w4ti45FeZNAILVbKG7g8HlEL6jVosPNJ4OPciNLKzlJjprSS7GEB+gIPESW7NcwA6fT8uuIPrfPwflupHVpY3/M59Lbuyw1P//Qcu1IvhxlhZtzWiD2u94725t6nwD3GCQ4qk03EcR7aXztzEAIKwhNM4oVYBsKz6TRHRRBpuOO4ftRrAh42MhXAjJrIG/sU64Xba4/lPZ4BdxzX3ld6rOx9pfWQdJ6P9dNLmrXBtJ4M2NKcQpzH5SMae3rrsLdhTup5XD63USw2YBVr9GA1+H4e1zdRPe/DQCGicCA3ZuX3jIhi1dM0V0+4Cc6f6e1ztr0bl601p242wBe4YdNkvqflik/b++Ox4j+ei/4BDO5LBl5NrWMAAAAASUVORK5CYII=" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.imperial.ac.uk/media/imperial-college/about/leadership-and-strategy/vp-education/public/Vision-for-Education-in-the-Age-of-AI-26-06-2026.pdf" target="_blank" rel="noopener">www.imperial.ac.uk/media/imperial-college/about/leadership-and-strategy/vp-education/public/Vision-for-Education-in-the-Age-of-AI-26-06-2026.pdf</a>
+      </div>
+    </div>
+    <div class="finding" id="n5">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">5</span><a href="https://data.research.cornell.edu/2026/11/02/university-policy-on-ai-in-research-published/" target="_blank" rel="noopener">Cornell publica su política institucional sobre uso responsable de IA en investigación</a></h3>
+        <ul class="resumen-list">
+          <li>Política 1.8 &quot;Responsible and Ethical Use of AI in Research and Scholarship&quot;.</li>
+          <li>Define principios y responsabilidades del investigador para asegurar rigor, ética e integridad en investigación que involucra IA.</li>
+          <li>Exige usar herramientas aprobadas por la institución y no cargar datos privados, sensibles, propietarios o con control de exportación en plataformas generales.</li>
+          <li>Datos institucionales de riesgo moderado o alto solo con herramientas revisadas internamente; minimización de datos personales.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Modelo de política de IA para investigación, separada de la de docencia.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Política institucional (investigación)</div>
+        <div><b>Fuente:</b> Cornell University – University Policy Office (Policy 1.8)</div>
+        <div><b>Fecha:</b> 2 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKwAAACsAQAAAADOSnp1AAACAUlEQVR4XrWXza0jQQiEC8v36gwm/7AmA4iA1UfvZaV3eRJrW7LcB4Yu6gdH64dXfX46lX55XBEhnQg+p+rMwS+L/NyJsjs7U+l0S50c5ErtjypUR3a5ZMsc7PR9G8xHp8vnrRNzsNL3d0o9SoVkdz17tQfvVIN3twX6W3hHHin/mTMHK5iouzuVkMVuyMLBTu1MCf2kOy25+b1UuzPdBnZGyZOUS/xWe4aYrRTfPGqp728xyfPq5KPSq2Od3OG3skF5Ws90yt1awwRKewB32x6Zbs2SamCubPGg0c8KBz96jf9BwuOygPxs4S2AHi9JgQl32OlbOLcHcBDByHmvYBIw0HrlAvfocj25k2l0faXZ2b6X2JrlQEF9aKJxLWxrBRN80JRXC5Ijn17C+1NRpfLJYJChl5EucfBqBeaNIFtOb+mSkqCNfyeu2L2XO8KcGOK9As61hPdkzu22YQrCaW/xJAlIIo08gyVQfImD9ItuEA12soh3UpHxTTKA9Z5/T1CiGpkbAMqW5r9MsyMdHSpVHuJySTuzPICyPfwGkjUOAgFbz0TbpfpWbXSJLGddYwEfhe5w8O8ey/Ywuyz8Xus76XSWwEnKa1krfd/dnkgL5bH0YCg7mXZr66RVTx7le+QlDn4wWJ+2gt3kLXJtbz+ZnZB4mIi4jruCd/zH/8V/AIaHprsCAFyWAAAAAElFTkSuQmCC" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://data.research.cornell.edu/2026/11/02/university-policy-on-ai-in-research-published/" target="_blank" rel="noopener">data.research.cornell.edu/2026/11/02/university-policy-on-ai-in-research-published/</a>
+      </div>
+    </div>
+    <div class="finding" id="n6">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">6</span><a href="https://sheridan.brown.edu/gaitl-committee-suport-instructors" target="_blank" rel="noopener">Brown adopta el informe GAITL y publica plantillas de política de IA para programas de curso</a></h3>
+        <ul class="resumen-list">
+          <li>El comité Generative AI in Teaching and Learning (GAITL) recomienda publicar lineamientos que aclaren las expectativas de uso de IA y que los comités disciplinarios consideren las reglas documentadas de cada curso.</li>
+          <li>A largo plazo: actualizar los códigos académicos y acordar estándares compartidos con instituciones pares.</li>
+          <li>Cinco declaraciones modelo para el programa de curso: &quot;Sin IA&quot;, &quot;Permitida como apoyo al aprendizaje&quot;, &quot;Usos documentados permitidos&quot;, &quot;Varía según la tarea&quot; y &quot;Varía según los objetivos del estudiante&quot;.</li>
+          <li>Herramienta interactiva &quot;AI Policy Explorer&quot;: el profesor marca usos permitidos y prohibidos y obtiene un borrador de política para editar.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Convierte la política institucional en instrumentos prácticos para cada profesor.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Política institucional (docencia)</div>
+        <div><b>Fuente:</b> Brown University – Office of the Provost y Sheridan Center for Teaching and Learning</div>
+        <div><b>Fecha:</b> Informe de julio de 2026; recursos de la fase 2 publicados en agosto de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIwAAACMAQAAAACGu3yTAAABbUlEQVR4XqVWwY3kMAyjBvOnOpj+y5oOqAq4oPdwOOztY2AlnziAGZKirJTx45rHzzfAh6+mqgZTyJ3Fpxv//+ITxmBagxbO4kMSv7GfAtrdfr8Ovw0WAKLlJl7nW9e8ntk9Rkk9nhXWAzQ4bUDuLO55lRrQXx+zuNZYJ19F4M3vxX2+oOxnqMmitOAFgbRIiqIF32uEGUYmeJ42fsGiITNActhdew+JMB2hpuyVRpmwADqQ2mDFIVCKSCv232u0yUSCSgUMLbCSqeNTKhCl91jlYQPvFwZwpZvuNepPJSkkEbt8IX4dSHmZVZ1OTGRPwrjyPv0DKHGFV95HGk4zpsOVal57/0gMRhqlkN3DbR0NwmmkncakNHGIPqWJFhrPqI5E9vQkHNd+5RxMR58eynmxyMTjjGrVVHJa7b7ndWYtIjGzKElbYrFc5Lgxs8A6fp0DP6YlFfd1fCJ2kZ0fk3J+mq7r+D23/73usb4AvecFxCvuvp8AAAAASUVORK5CYII=" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://sheridan.brown.edu/gaitl-committee-suport-instructors" target="_blank" rel="noopener">sheridan.brown.edu/gaitl-committee-suport-instructors</a>
+      </div>
+    </div>
+    <div class="finding" id="n7">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">7</span><a href="https://www.koreajoongangdaily.com/korea/seoul-national-university-weighs-mandatory-ai-course-for-every-undergraduate-by-2028/12986060" target="_blank" rel="noopener">Universidad Nacional de Seúl estudia un curso de IA obligatorio para todo el pregrado</a></h3>
+        <div class="chips"><span class="chip">En estudio · meta: primavera de 2028</span></div>
+        <ul class="resumen-list">
+          <li>La Universidad Nacional de Seúl evalúa exigir un curso introductorio de IA como requisito de grado para todos los estudiantes, sin importar la carrera; meta: primavera de 2028.</li>
+          <li>Un informe de seis profesores propone tres niveles de cursos según los conocimientos previos del estudiante.</li>
+          <li>Plantea dos formatos: un &quot;mega híbrido&quot; de 400 o más estudiantes, o secciones de 100 a 150; sugiere empezar con el primero.</li>
+          <li>La demanda de cursos de IA en formación general pasó de cubrir cerca del 34 % de los cupos a cerca del 79 %.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Universidad líder de Asia que avanza hacia la alfabetización en IA como requisito transversal, diferenciada por nivel.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Intervención curricular</div>
+        <div><b>Fuente:</b> Korea JoongAng Daily</div>
+        <div><b>Fecha:</b> 23 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMwAAADMAQAAAAAXWXFfAAACpklEQVR4Xr2YQW5jQQhE6Sj74ga+/7F8AzhBjR7tSLPJZvQZx3LstvQxUFQV/zh+efTXb99E/ONXfc6JjMhM/nVmZ8/hP17w918YZZcdoVCUFC7fw3o81qnImp+SlcFTWffw8VjfN+VXRL3cL7Lr1JwtxUpnp0+ET8tZvRLrK0R/8i1luY51umMOH8/rVEbchv394PDxWGHbpSjPX01KnHkhFpdnnu9M23LUnC3EcpRKrig5pJAtlWolFtcPSZSNGQ5VuFb6VWHBHC7dQOId6T6PDXABN00ylLFCYe3kVZJlFZiwoULyszbyqp/L06MZbEJqo4amgLdsBRBtlYDhQl4uxqmqmGgqeUNuzZeHpDyoUCko4Uq/SITkQqJhdK8sgPk45r+bXBptVKAqSNn7jcA8HiuA3MBiuILqfSzA83nB6ZoRtrAdBB/7scGHo130B8aYrD7U/3xe+A13quJ0uPE6inbnhi473xFqNU4qdBSt97xfwAaoqBEv0I5HHJO40S/gNwC5Ez18ReMW+nUZiSYN4fMZbtzyG6MjVzKZNmIjXys4PE6q1pXhvK63VQt7CmpVguYREiHIOBuS3cAhPgMI4nKGd5HMHd4YmA8f0qqRlqGQhbwwNEAQ4eLt0CLyvBALZ30HmMpRReQMR/B8v4AGxE4E4o2OzWQvxLoUVfSJ+jFaDPZKLFojCHFUC94Y3K/06yPE+OpxbCHWlJW8hpUwuyR2zZv4uFLD6dcIy8/+Ndq84LG/ZoDFKvsKV+OkWJxfG7rMvuzDSPOCYUOiib6AedhwPD17690cxo4+H+s7OucuTZb6hCPrBM+FGt5C6SW9Tth9ehaHiPeCt5kl5ZLth61mYVnh3tueATwkNWZj6T7bmCdoHu82U8ynIePHcXj+433RP0OwV/eQi0auAAAAAElFTkSuQmCC" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.koreajoongangdaily.com/korea/seoul-national-university-weighs-mandatory-ai-course-for-every-undergraduate-by-2028/12986060" target="_blank" rel="noopener">www.koreajoongangdaily.com/korea/seoul-national-university-weighs-mandatory-ai-course-for-every-undergraduate-by-2028/12986060</a>
+      </div>
+    </div>
+    <div class="finding" id="n8">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">8</span><a href="https://www.uc.cl/noticias/como-la-uc-esta-integrando-la-ia-y-las-nuevas-tecnologias-a-su-modelo-educativo/" target="_blank" rel="noopener">Pontificia Universidad Católica de Chile crea la primera Vicerrectoría de Inteligencia Digital del país</a></h3>
+        <ul class="resumen-list">
+          <li>Nueva Vicerrectoría de Inteligencia Digital (vicerrectora: Paula Aguirre) y nuevo director de IA (Marcelo Arenas), en el marco del Plan Estratégico 2026–2030.</li>
+          <li>Proyecto &quot;IA en el Curriculum&quot;: formación transversal en IA (técnica, ética y social) en todas las carreras, junto con pensamiento crítico y uso responsable.</li>
+          <li>Ecosistema de chatbots y agentes institucionales, además de actualización curricular, formación docente y apoyo estudiantil.</li>
+          <li>La guía &quot;Orientaciones para el Uso de Inteligencia Artificial&quot; (versión 2026) fija cinco principios para estudiantes: centralidad de la persona, comprensión y evaluación crítica, transparencia y responsabilidad, autocuidado y bienestar, y seguridad y protección.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Primera universidad chilena que eleva la IA a nivel de vicerrectoría; pasa de la alianza tecnológica (ConectIA, reportada en junio) a una estructura de gobierno y currículo.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Estructura institucional / Intervención curricular / Lineamientos</div>
+        <div><b>Fuente:</b> Pontificia Universidad Católica de Chile</div>
+        <div><b>Fecha:</b> 10 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALwAAAC8AQAAAADqMvkGAAACSklEQVR4Xr2Y0Y0bQQxDOcb9czpw/2W5A6oCBU+b5OvycxBiGF54DAyXQ4rS+rS+fdXr+3XpBz/UOUe6Kql0q45qln6w1b/u6kvN9tK1VLFa7w9Lixgvcef3U65E99y6YmkT42sI1nWpbpelnFla5PFgWFIfHT7yHOsixkvGWZ9KpdPXevcsLWKcXP259b8vlhYx1N0dSy11pMCGpU2MhP27uUptB6hdjFaA6KgNH7fgtcpj7tyO3G2lnZblZYw4tttDAS6os4uBFLwVDVhsllY1R+ihILc7nusyhoMKnFIrTqIky3oErUcDP8c1Ht49K8PBjbFQgoPqXuYxNBr/sj3KuLWvB4mV0YP6eI5s1VeZkqPy8JbGvvsYEqU+fQTvToCt8uh+KtBc4UFe7erxqrol3Z7R5LrfpVK82aM0SUKXevKWaJ8+sqn5CBH6FDhUxvT3VYxQFRQ69nUGZjuvuulSFDeWmv6Bu3Z5zJZPLIragMSuHqdPpLdycq2Ur1Ly6iw6bYOzalLKmgbVWc6rsS3jydM5MNl6P2ecok3h32m4Y7NdzYlBRpEnUBB9vm3WIFqQg3iLfjWAy/2cGWTaX2Y2YcCeeNnkMXMu9QeHJ7doKasYM41Q7JOEc07DZJHHF+X9UQ2fuuCcrpPVbCdmmRhG87Hx+nz1QvRSfS6JXudenHtXn6O+xAHdqEtHNlF1lvPq9zOnb1l5S+W3VZ9VHk9KPY9RDLvUB2w2fTVtFsWJKQzM08h2DeKrKXQSXRZtkWa7WB/nP/zv8wuUigadFDKjqQAAAABJRU5ErkJggg==" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.uc.cl/noticias/como-la-uc-esta-integrando-la-ia-y-las-nuevas-tecnologias-a-su-modelo-educativo/" target="_blank" rel="noopener">www.uc.cl/noticias/como-la-uc-esta-integrando-la-ia-y-las-nuevas-tecnologias-a-su-modelo-educativo/</a>
+      </div>
+    </div>
+    <div class="finding" id="n9">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">9</span><a href="https://www.unicamp.br/noticias/2026/04/23/uso-de-ia-generativa-e-regulamentado-na-universidade/" target="_blank" rel="noopener">Universidades públicas paulistas (USP, Unicamp y Unesp) regulan el uso de IA generativa</a></h3>
+        <ul class="resumen-list">
+          <li>Las tres universidades exigen que estudiantes y docentes declaren el uso de IA: herramienta, versión, modelo, forma de uso e incluso los prompts.</li>
+          <li>Unicamp aprobó en abril una deliberación de nueve artículos que regula la IA generativa en lo académico y lo administrativo (seguridad de la información, datos personales, propiedad intelectual e integridad); lanzó en junio un portal y un observatorio de IA, y su guía pide a cada docente comunicar las condiciones de uso en asignaturas y evaluaciones.</li>
+          <li>USP creó en marzo la Oficina de Transformación Digital e IA (ETDIA), adscrita a la Rectoría, para proponer políticas e impulsar la enseñanza de IA en pregrado y posgrado.</li>
+          <li>La guía de Unesp clasifica usos permitidos (traducir, resumir, reformular), prohibidos (entregar trabajos hechos por IA como propios o usarla en evaluaciones sin autorización) y dependientes del caso; los docentes pueden usar IA para planear o apoyar la corrección, siempre con revisión humana.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Las principales universidades de Brasil convergen en declaración obligatoria detallada y en estructuras institucionales dedicadas.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Políticas institucionales / Brasil</div>
+        <div><b>Fuente:</b> Unicamp (Deliberação CONSU-A-005/2026 y guía institucional); USP (Portaria GR 9004/2026); Unesp; Olhar Digital</div>
+        <div><b>Fecha:</b> Marzo a noviembre de 2026 (guía de Unicamp actualizada el 11 de noviembre)</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKwAAACsAQAAAADOSnp1AAACAklEQVR4Xq1XwY3jQAyjAv+pDqb/stwBVYEWlLPA4ZB9BNAgj0QPhuaQkhyND6den6rAl+WKiAokCpkRBRe+BfnMBOpWs0URzX4K+pLgX09ZASB5p5QqYgor2Jf/siAc4iB4PxRWsN8gWQIEgavY1rhwCgnxzpzCCu9QmvC/x4UVbHSPUUjK38EprGC/ClU5clvrJCKydjSBZFu3gCb9GAKX/A2hIbFJNUipsZUda8z3XTqYxEi/oje6nfIW6U+PQHs+oYn3QBNqCWt6W+5uWGwY3/Hc0eRido7/WCQK6CR3+veI0DS2/B12zNJdho4jX0A2siCGf6/45AXnEsQRwnpX8yxhX0Cj8qZQLCCe+bnE26B3WhRxeoqTtIJ9oXiUHYCCwF12zQ72i8g7kGyhrYqDv4QNTdAN6KlGtIO0kx3IZ0I/Xp9etTQb4PZqdK8ovkuzX8o83E8cRwcSnFa+179n1MDw02MhP8eKB0dno/dD2tHcu0vvI26rMyZmOdnjbc7tq5RxPXe2sC1sR0mRRInwuryYHc8dD3mr4n2QW9mZNeq9hduGDuaST5598EAJN3DrstarHsYTIbtleG9pcqH8tjC00aFT4YG/kx2vI7/76wxkv/zs5PIhmOHs1PTv9A0s8bbedqDdMvfoHWgJG26q07if1M/+toL9nuv/nZ296gceP3/NwiQ3GwAAAABJRU5ErkJggg==" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.unicamp.br/noticias/2026/04/23/uso-de-ia-generativa-e-regulamentado-na-universidade/" target="_blank" rel="noopener">www.unicamp.br/noticias/2026/04/23/uso-de-ia-generativa-e-regulamentado-na-universidade/</a>
+      </div>
+    </div>
+    <div class="finding" id="n10">
+      <div class="finding-icon" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4F46E5">10</span><a href="https://dplnews.com/tec-de-monterrey-lanza-cuatro-licenciaturas-en-ingles-para-formar-talento-en-ia-y-datos/" target="_blank" rel="noopener">Tec de Monterrey abre cuatro licenciaturas en inglés, entre ellas Inteligencia Artificial y Ciencia de Datos</a></h3>
+        <ul class="resumen-list">
+          <li>Nuevos programas en inglés en el Campus Santa Fe (Ciudad de México): Ingeniería Financiera; Inteligencia Artificial y Ciencia de Datos; Inteligencia de Negocios; y Comunicación y Producción Digital.</li>
+          <li>El programa de IA busca que el estudiante &quot;no sólo use la tecnología, debe cuestionarla y construirla&quot;, con bases en matemáticas, estadística y programación.</li>
+          <li>Se suma al rediseño de más de 44 programas para integrar la IA anunciado por el Tec en junio.</li>
+          <li>En el mismo sistema, Tecmilenio lanzó el 23 de noviembre una Ingeniería en IA con énfasis en IA generativa y agentes.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> La principal universidad privada de México consolida una oferta curricular específica en IA, además de integrarla en sus programas existentes.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Intervención curricular / México</div>
+        <div><b>Fuente:</b> Tecnológico de Monterrey (vía DPL News)</div>
+        <div><b>Fecha:</b> 3 de noviembre de 2026 (inicio en 2027)</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALwAAAC8AQAAAADqMvkGAAACUUlEQVR4Xr1YwW1rMQyjg9ypDbL/WG8DagJ+UO6lQHsphJ8CSesA5pMpknKP8eOrXz+vA3/4os85XQdd1ag+pzpLf9nq96eyhdahHgAl4DNLf3jc3zH6gCp0sQr+SMjSJsY74P3hg+77K+ZzHYMtFgqtcl2ITYwXaMAfCLCIfuxZWuTjqJD9v72ytIgB25YYDIuieZc2MbI/CU4tEi3JXK4DJghaUIiwYW2fFXG3FkhCgmjv1iGD9CCBkkXC5CYf79hHFR5UzqoL7QKezd5FKM4BeTpYJFPKbl8ZzM75iPoCMqe22rtgVDH7huuwnvdNjLA9IrRMU4i1bNcRewpQHj4Kz5/Qah1R9qCEBgWN0nYdkV40HikOMzJ2NfiGD8aw8NQZ9y2guamPF0pWPTc/gEb8qlY1+GJXJ15P9lfptBqs3TrGqIpExX3j8eNdi/oIH2eS8MGJNmZm4GrWTmhEgDJ15ZcW2PUrJZzI6GN0EbVncfGsRnY3azUpG5y01iaGUwi/IirtOzJc9d3jgk5UXmH8OE0c89qsY5w8XDgjyYwn41mbGLZmXvAE4G2vTFybGBmm7uQzbjh852cT46uGyCK6uH22nB85l0gvU2lEyBj7rrdPtDopG6bHr2Y2XT2r4WAaKm6YuSdlLfORLopdzXvSPZSv9u7ca1H4nEKDOFRuUqt3zvSR5v4RI0lDXUPZ5SPKuLqbsSH2texXI7XuOt0zlEzomr2Zg1fOuaJV87kRuJ21w8c4eqwwLTWT4jIfKSNCzL0wl86octevzn/4v88/PMLVujJmSZsAAAAASUVORK5CYII=" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://dplnews.com/tec-de-monterrey-lanza-cuatro-licenciaturas-en-ingles-para-formar-talento-en-ia-y-datos/" target="_blank" rel="noopener">dplnews.com/tec-de-monterrey-lanza-cuatro-licenciaturas-en-ingles-para-formar-talento-en-ia-y-datos/</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-title" style="background:#B45309"><span class="dot"></span> EVALUACIÓN E INTEGRIDAD ACADÉMICA</div>
+  <div class="findings">
+    <div class="finding" id="n11">
+      <div class="finding-icon" style="background:#B45309"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.7 8 11 4.6-2.3 8-6 8-11V5l-8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#B45309">11</span><a href="https://www.timeshighereducation.com/news/ofs-pushes-person-exams-protect-sectors-reputation" target="_blank" rel="noopener">Regulador inglés exige evaluaciones válidas y más evaluación sin IA</a></h3>
+        <ul class="resumen-list">
+          <li>Informe conjunto &quot;Making AI work for students&quot; (OfS 2026.56), basado en conversaciones con más de 300 estudiantes y docentes de más de 120 instituciones (junio–septiembre de 2026).</li>
+          <li>Cita encuestas HEPI: el uso de IA generativa para trabajos evaluados pasó de 53 % (fines de 2023) a 94 % (fines de 2025).</li>
+          <li>Concluye que los detectores de IA no identifican el uso de forma fiable y advierte contra usar procesos disciplinarios para &quot;arreglar&quot; evaluaciones no resilientes.</li>
+          <li>La OfS exigirá evaluaciones válidas y confiables; en muchos casos, evaluación segura (sin IA): exámenes presenciales, sustentaciones orales y presentaciones. Advance HE lanzará una Change Academy sobre IA a inicios de 2027.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Es la primera vez que un regulador nacional vincula de forma explícita la IA generativa con la validez de los títulos y anuncia posible intervención.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Evaluación / Políticas públicas</div>
+        <div><b>Fuente:</b> Office for Students (OfS) y Advance HE, Reino Unido</div>
+        <div><b>Fecha:</b> 11 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKwAAACsAQAAAADOSnp1AAAB+ElEQVR4Xq2XvY0jUQyD+QznVAfuv6zpgKqAB+rtRbcXGNAEa6wCWqY+/cwxfnn69VsU+DLc55w+1Qc4VaeRwLciv2cC2TJMizDsCejLBP/3K5OxD1AQdMoTWNIG0McPqE+RT00Oe9pQVQtoNLSpzSGFwJGPPjWBlbyPCj+5/n0SWNGGHVAcRhhibmBHW5YiDCr4xRAuMfiOBYBLID8NIibt+A0rdhOCScZ7ecnvF6BPXGF+wDN/y1t5myDs5Mzb/Wu1dARFyJSgkIKlWsKSLnwkqNCyxUkYZPpyPAnn+X+N73GETs4GGcPXtD2FVOopwLF7S3scHsWxRuaW3y8+Y/VFkegAzi2+Q7d8F9qgvue3NWbLAWY+g+XKHHx39uQszLBINF3PlicpXoSZGnIgXOM7twNH9PaRc0eseHKtTvmCubIXElrRPio3Cw13lsJA3kt+/0yqIBIWr/M7eY9eZlTQnp5cnN/X7UyS+z3JfMnvO6FmWM1UuW255ckP4Nlm2TqhcUs7eyzp5mqb/Gfp7zAYHzrrXTgRbndph8F5b8A5eKoN4bmn7Ere971BcTqIZ2wt7uIo5iKMZE6guL7j93uO70oxVeARWGdp74w2msf1dOSL6iW/36A7zVhPGtJHGVw7nszgm5aZ2yftmWW/wsnw/c+z8178B3nPhzWfQaRWAAAAAElFTkSuQmCC" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.timeshighereducation.com/news/ofs-pushes-person-exams-protect-sectors-reputation" target="_blank" rel="noopener">www.timeshighereducation.com/news/ofs-pushes-person-exams-protect-sectors-reputation</a>
+      </div>
+    </div>
+    <div class="finding" id="n12">
+      <div class="finding-icon" style="background:#B45309"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.7 8 11 4.6-2.3 8-6 8-11V5l-8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#B45309">12</span><a href="https://arxiv.org/abs/2611.21476" target="_blank" rel="noopener">¿Preguntas &quot;a prueba de IA&quot;? El mejor modelo resolvió cerca del 83 % de las diseñadas por docentes</a></h3>
+        <ul class="resumen-list">
+          <li>75 preguntas reales de 17 disciplinas aportadas por 37 docentes de diez universidades de EE. UU. y una del Reino Unido; 61 fueron diseñadas intencionalmente para resistir a los LLM.</li>
+          <li>El mejor modelo obtuvo aproximadamente 83 % sin materiales del curso y 85 % con ellos.</li>
+          <li>Identifica cinco estrategias docentes de &quot;blindaje&quot; y prueba su efecto; hay diferencias según modelo, formato de respuesta y estrategia.</li>
+          <li>Cuestiona la viabilidad de los trabajos en casa y exámenes en línea como evidencia de comprensión independiente.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Muestra que rediseñar preguntas no basta: el enfoque debe pasar del &quot;blindaje&quot; al diseño de evidencia de proceso.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Evaluación / Investigación</div>
+        <div><b>Fuente:</b> arXiv:2611.21476 (Mingole, Yadav, Lee, Sundar y Yadav)</div>
+        <div><b>Fecha:</b> 16 de noviembre de 2026 (preprint)</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHwAAAB8AQAAAACDZekTAAABK0lEQVR4Xp1VwW3kQAyjFvlTHWz/ZbkDqgIGFPJI7j4LzcfyGOaIlKgp48+a19934IONqaqpATAJP/nl/1NskY2pd8IbxhTwsJuz4Qep/5vHVzaGD1q9364YaIzwXDFKxKBdDCPMJY8KBf0wTHjgAtuWIJMbXjAUhG00AtQFo1zuZwFQOHKJFhZBWmF14WLClEOE4E1TpSw0vfLylEdo2ECIHPV4AZ4qGz0kTp6DYVJWnvBRD1LbGhH1pkd8S7GM8nTf/OK1HCrVKZ28DytszO2Tmx5f834eYDCjQh/rErPaoOH479DrO9fRFedOXHfA2P40pJgmwQlDkCLmjpDTDNq5TjTfRkOn/liMeK0aSpecuKwezuiIYy4YL1T1qHO7aMBLXbaov9bl3v8GZ+29TUAI9ikAAAAASUVORK5CYII=" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://arxiv.org/abs/2611.21476" target="_blank" rel="noopener">arxiv.org/abs/2611.21476</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-title" style="background:#16A34A"><span class="dot"></span> INVESTIGACIÓN Y EVIDENCIA</div>
+  <div class="findings">
+    <div class="finding" id="n13">
+      <div class="finding-icon" style="background:#16A34A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#16A34A">13</span><a href="https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review" target="_blank" rel="noopener">Stanford SCALE actualiza su revisión de evidencia: 52 estudios causales sobre IA y aprendizaje</a></h3>
+        <ul class="resumen-list">
+          <li>Revisa 52 ensayos aleatorizados y estudios cuasiexperimentales; la mayoría de los estudios nuevos involucra estudiantes universitarios.</li>
+          <li>La IA tiende a ayudar cuando se usa como apoyo para comprender o recibir retroalimentación, y puede reducir el aprendizaje cuando produce el trabajo por el estudiante.</li>
+          <li>Las ganancias inmediatas en desempeño y confianza no siempre se traducen en aprendizaje duradero; los efectos a largo plazo siguen sin conocerse.</li>
+          <li>Un estudio nuevo encontró que dar a docentes una herramienta de apoyo con IA redujo la motivación y confianza de los estudiantes; los docentes la usaron sobre todo para generar materiales aceptados con mínima revisión.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Síntesis de mayor rigor metodológico disponible; diferencia entre &quot;IA que apoya el pensamiento&quot; e &quot;IA que lo sustituye&quot;.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Investigación</div>
+        <div><b>Fuente:</b> Stanford Graduate School of Education – SCALE Initiative / AI Hub for Education</div>
+        <div><b>Fecha:</b> 10 de noviembre de 2026 (agenda de investigación complementaria: 12 de noviembre)</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKwAAACsAQAAAADOSnp1AAAB9ElEQVR4XrWXsY1jQQxDKWNzqgP3X5Y7kCrQ4cmbHOALDOh+YPtPwKEpipqJ0YenH59WpS+XOyIUGRHZGaHchS9BPjP50ahVzpeUEt8snGA/1CFlytLYL3kXjrB5/FKms9qQ/17Yf2nC83K7+pUVCHKF/ZCBC5WeKht15kiTqJTqr//EwoneGp6asfhdqn0/wX60MtqZPeMIDZ450gSNDV1NuZb5qG54g1aLaVWxU1k+wi7XuCTXSF7560hvjZCBDWyZktpXvEdjGTGGSHR55g4bYKTmk4Ki/IkHgVx/rBTsg8GvsFUrhN/Ns8JfebBgvG6hN8tr8yPe+KTGGqy4dkT7K72B17bOunH79AZ7U4pYVQ2CDOrfYEOQBF/0V4jh+Tyal2Qq7bItNEXzY5QbTd7+RmRcglFcdx5kHlBBAlB4Za58MrTOFpOeYZNDTdYgKAMuWe450wSxcSDE14l1pkmZuUYJN042Y8965x2AdObvsCRejjy40xfSW9BNrCtsOoeAoj/fM5PSXvEG2cQgE5POPMvBHezIwEmCeXbnkz0PjrL62UNS7ZH56E7CsafVHE1CzdXh7IwcpSy3lNOSedXETS1/YAndUlLUtCrr8E6yp01VZ1uonjfYOxt2MtCPqzV+P/L35hTM91xPil9hx3+8F/8BcFOIzKGpgRsAAAAASUVORK5CYII=" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review" target="_blank" rel="noopener">scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review</a>
+      </div>
+    </div>
+    <div class="finding" id="n14">
+      <div class="finding-icon" style="background:#16A34A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#16A34A">14</span><a href="https://arxiv.org/abs/2611.19099" target="_blank" rel="noopener">Ensayo aleatorizado en 19 universidades: la IA diseñada por el propio docente mejora el aprendizaje</a></h3>
+        <ul class="resumen-list">
+          <li>Ensayo preregistrado con 7.200 estudiantes, 42 docentes y 55 cursos STEM aplicados en 19 universidades, durante tres semestres (2025–2026).</li>
+          <li>Los docentes diseñaron sus propias soluciones (tutores socráticos, simulaciones, juegos de rol con actores simulados, agentes de práctica), en lugar de recibir un chatbot genérico.</li>
+          <li>Mejora del aprendizaje medido con exámenes presenciales supervisados: +0,32 desviaciones estándar a nivel estudiante y +0,26 a nivel curso; sin cambios significativos en compromiso ni satisfacción.</li>
+          <li>Contrasta con estudios previos negativos con herramientas genéricas o centralizadas; limitación: solo cursos STEM aplicados.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Evidencia robusta a favor de la adopción &quot;desde el aula&quot;, con apoyo técnico al docente, frente a despliegues genéricos de arriba hacia abajo.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Investigación / Uso de IA en aula</div>
+        <div><b>Fuente:</b> arXiv:2611.19099 (Li et al.; University of Michigan y 18 instituciones)</div>
+        <div><b>Fecha:</b> 14 de noviembre de 2026 (preprint)</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHwAAAB8AQAAAACDZekTAAABIElEQVR4Xq2VwY3EMAwDqSB/qoPrv6x0QFXAA7372XsthPMnTACPHZqSy/gYc32+A198mKpCTTX6yC+m/F3lhjEAMaUjF4wLUxg1qY7cMTJ6HjSPXO0jg+C8zV0xmMmG+zlywSg1oLfTkQvGRdv4CeTnyAUDEmDJeqsNw5BFxAsFtmEIkGOmbNg7Bm1CpAmTS0YcgUIwtvuIFZmemKz8uKmenKxHQHlT+7HSovSydOeHIQl8EXZ+3ONO3IsoQNv+oYIeDCWDu6yfeIBM2Jd+SAm7T0igVd3COZfzSN2tGKevE0ZNcrKq/St1Nq4hE/feeHr6Otp8CpWdLGr/Pm1QBbPdvWK8li2pH87s86GT83Szbf/IrwQDJmSbHlT/cO//AqSyy4NgIW2OAAAAAElFTkSuQmCC" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://arxiv.org/abs/2611.19099" target="_blank" rel="noopener">arxiv.org/abs/2611.19099</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-title" style="background:#0F766E"><span class="dot"></span> ESTUDIANTES</div>
+  <div class="findings">
+    <div class="finding" id="n15">
+      <div class="finding-icon" style="background:#0F766E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#0F766E">15</span><a href="https://www.insidehighered.com/news/student-success/academic-life/2026/11/17/ai-changing-college-old-challenges-persist" target="_blank" rel="noopener">Encuesta Student Voice: 8 de cada 10 estudiantes usan IA; 25 % cambia su forma de escribir por miedo a los detectores</a></h3>
+        <ul class="resumen-list">
+          <li>Muestra de 5.034 estudiantes de pregrado de 310 instituciones (encuesta de octubre de 2026).</li>
+          <li>34 % dice que la IA le ayuda a estudiar con más eficiencia y 33 % a abordar conceptos difíciles; 30 % depende menos de profesores o tutorías.</li>
+          <li>25 % ha cambiado su forma de escribir para evitar falsos positivos de detectores y 16 % reconoce depender demasiado de la IA.</li>
+          <li>Para los estudiantes, el uso responsable significa que la IA ayude a aprender y no haga el trabajo (65 %) y transparencia sobre cuándo se usa, incluso por los docentes (60 %).</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Muestra efectos secundarios de la detección automatizada y la demanda estudiantil de transparencia bidireccional.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Estudiantes / Investigación</div>
+        <div><b>Fuente:</b> Inside Higher Ed – Student Voice 2026–27 (con Generation Lab)</div>
+        <div><b>Fecha:</b> 17 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALwAAAC8AQAAAADqMvkGAAACPUlEQVR4Xr2YwW1kMQxD6WDucgfTf1m/A7kCLh6dXBbZS6Dsx2CAeADrUxQpKcv69jkf359LP/jhrLV09traW/uss0+OfnDVv95KbbdV6i6rq+TiqAdjvHR2Hx/VfuTV0hZHkzheAXhqP0erq7Z65WgUB08dQGjXAdJ0jPDRrny3qlSe5mP1lvqviuBoMFeyA8EluQkGJns0BvfafcGUyRQnszHU5YIIy1WdIDWcKxUJAoPVQDJwRnEYFK6rcMwrBjacKxevX3y3SJoBM4qjkx/IvtwXqRqOYcFAXh1PTKZa03yg7LILptXg4jOpQV4/THeRNao3Lj8awzErkzRIob6AMxkDVVNKXfDRbgQ4zAeei9sWfICgoslZHNBR1w5lq2Jgs3xQt2QITiDb5G2Wj3X7XmnVgRmtGPD7meS84RkOwruoqjj9YIyXihmh9d4MC94+WqozOTNQV8gbX79WAu+zfGDrX4Wb6Y2g4/rAzJEIXGAouMosH4Jh1BFX/5wguqZ99zpuuLj6iKkM1tUdo2ECh88MhDUO40h7goF4CFppRDKMowOA53MUnfYrtJ3mhyqygvyCPshU/J3xDQT8Oc1H7mXeZfS5I+94j4otcn3mXZxlmI8PxkNp15N55Bz1dq/RXS3dAp2jPbRuqriHa/drj0IUNMD0wVnOcy/ukbUjAWiHkxq8e+0uH73NkrZlrfMbe+3DSn7eT0lrUQTDfTB7bOw2cxAjyrRfcS1DVTa2OFZ2tkFPXP/h/z5/AOT6DT0tiYHuAAAAAElFTkSuQmCC" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.insidehighered.com/news/student-success/academic-life/2026/11/17/ai-changing-college-old-challenges-persist" target="_blank" rel="noopener">www.insidehighered.com/news/student-success/academic-life/2026/11/17/ai-changing-college-old-challenges-persist</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-title" style="background:#4D7C0F"><span class="dot"></span> FORMACIÓN DOCENTE Y MARCOS DE COMPETENCIA</div>
+  <div class="findings">
+    <div class="finding" id="n16">
+      <div class="finding-icon" style="background:#4D7C0F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#4D7C0F">16</span><a href="https://www.digitaleducationcouncil.com/dec-insights/why-more-ai-in-teaching-is-not-always-better-teaching" target="_blank" rel="noopener">Digital Education Council publica &quot;Scaffolding AI in Teaching&quot;: más IA no es mejor enseñanza</a></h3>
+        <ul class="resumen-list">
+          <li>Taxonomía de uso de IA en siete dominios de la enseñanza y cuatro niveles de progresión, con el desarrollo docente como base y la equidad como marco.</li>
+          <li>Propone evaluar cada caso de uso con tres preguntas en orden: impacto en el aprendizaje, riesgos y recursos para sostenerlo.</li>
+          <li>Recuerda datos de su encuesta global 2026: 24 % de estudiantes percibe la IA en sus cursos como novedosa pero con beneficio limitado y 42 % solo &quot;algo útil&quot;.</li>
+          <li>Recomienda secuenciar la IA a lo largo del programa (no curso por curso) según la madurez del estudiante.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Marco práctico para pasar de la experimentación dispersa a una adopción escalonada y evaluada.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Formación docente / Marcos de competencia</div>
+        <div><b>Fuente:</b> Digital Education Council (DEC) – Teaching with AI Working Group</div>
+        <div><b>Fecha:</b> 18 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKwAAACsAQAAAADOSnp1AAAB90lEQVR4XrVXQa4rMQgz1ezhBrn/seYG5gT+Munbvc2T+Gmralh4iHEMCeGX1Z/fosAfwx0RQKEjqoCICfwR5PdMHgiNelFEqQ8xgRXsDzrQ7wETGfkmHNjBfu52GIkmQoXXz0t5z2rhRR7jz1rCTk0pXyioKk5gBTtYwDfZ73JgBfuTknAOkHkAJCawgg1adcz0F1B6E9rJG5RkhiUoxbRoljgxpokARd78obW8ne4PKYIfcytvKpn0qRRnCxK4xLdoPNJVzHRlzfiOTqS0OpB0KeEdcI9vw/oz2PI+tjix6iSkRt85/0t5P2iegqKAky9QbyG2+DbHcC3puoLkmr7FFJLm2nr0q7b4foDu7ERBjVDILW3Jq+Q8RxwupLPf07dxfSpHgNbjpg/aCW1Ug2l9r/nJAyKYIU8QARXIrT4PXXMihu+R4qYPmmdblcZMhpclr5r+6C7ps0Mhnf4Stu6xHGQ3Bu9gCdv9cqAtwTmcfslO3t8+L8xZt7zdKtaw3R5oLnCpX/QTdqUKYT/JZnkmXMn7mYHk9B1l1WNZtcUJ7oyivD3NHXOJ749PSiPZjB4PnKlthZO5NyBQp5NdKkb12n3HS42DPu0xPHGW8r53kvKPJUSyfZla4eS6t2efUbnHTXvhErY1mDOcUHBbXpur4j/ei/8B9rqYrUEpPokAAAAASUVORK5CYII=" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.digitaleducationcouncil.com/dec-insights/why-more-ai-in-teaching-is-not-always-better-teaching" target="_blank" rel="noopener">www.digitaleducationcouncil.com/dec-insights/why-more-ai-in-teaching-is-not-always-better-teaching</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-title" style="background:#7C3AED"><span class="dot"></span> GOBERNANZA Y POLÍTICAS PÚBLICAS</div>
+  <div class="findings">
+    <div class="finding" id="n17">
+      <div class="finding-icon" style="background:#7C3AED"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 7l-3 6a3 3 0 0 0 6 0l-3-6zM19 7l-3 6a3 3 0 0 0 6 0l-3-6zM5 7h4M15 7h4M7 21h10"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#7C3AED">17</span><a href="https://www.researchinformation.info/news/new-jisc-framework-helps-leaders-on-ai-adoption/" target="_blank" rel="noopener">Jisc presenta un marco estratégico para que rectores tomen decisiones sobre IA</a></h3>
+        <ul class="resumen-list">
+          <li>Marco &quot;Leading AI in colleges and universities&quot; desarrollado con instituciones miembro.</li>
+          <li>Tres pilares: habilidades, conocimiento y cultura; tecnología; y gobernanza.</li>
+          <li>Aclara qué decisiones exigen supervisión directiva (ambición, apetito de riesgo, financiación, responsables, estándares académicos) y cuáles pueden delegarse.</li>
+          <li>Se articula con el modelo de madurez de IA de Jisc y con una guía de implementación para equipos operativos; advierte el auge de agentes de IA.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Herramienta para pasar de pilotos a decisiones institucionales.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Gobernanza institucional</div>
+        <div><b>Fuente:</b> Jisc (Reino Unido)</div>
+        <div><b>Fecha:</b> 3 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKwAAACsAQAAAADOSnp1AAAB/klEQVR4XrWXwY3kUAhEi9bcIYPJPyxnUETA6uG5rDSXlVi31Wr9Q5l+QIFj9MvVn99OpX887oiQFNFR1RW1B/8o8nsk8oyHr5zR5PvbJ9ofdUjf3BHZLu3BkTaXu6SRvvsH/6F2pKSeVvWL7kR7edtEnWMeccc7IOy/8szBTdyzF0WSaY/24Ejbk/rRTIA480o7hkS2Jqzsgk7GFRMw0DEe2Z7MSeURk7FT0DbEZxFd8Z4c0fF8Zitm8ijuGLrcNVLX20ElPSc1+CU5LO8z9FS65TsffFtScmZ6E3rF22mTy0EX1JTKUZ3YJmoUaR1M5cq/NVt0s9E6J4n/rHecSZFT4oIL1K+YKEVLYlXbPzzoShsOb2N6O0hAOqlv/IQ7JfyP/ucBN9pIU4W4q0kro+JG+yNnqxyMm9R8xzrMTdxQ1uZSW+mY7BUT3A9z3akGH1zxhsmXnhpBpR5sMDarN/ugTDaXyRYMLn4Wd7qSgKcjGZ3Zpb5h8s7Ld99894cd9zd1wt6K0W7TQCZ9VSdfrRBMHjaJGoVYJI7iZo1iBrNI7JzAAm60d7KvbeOHcMGyTrQ/tEpH97OrbIlh7yMm3jG57odxM5Svcrl/vp9RV7eUVbKem7hXOxXFPKNryGTdaL/vaVQK5r2ZJa9HuQxeKRF9VPONnddRfcd/fC/+A+pApnvZAa76AAAAAElFTkSuQmCC" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.researchinformation.info/news/new-jisc-framework-helps-leaders-on-ai-adoption/" target="_blank" rel="noopener">www.researchinformation.info/news/new-jisc-framework-helps-leaders-on-ai-adoption/</a>
+      </div>
+    </div>
+    <div class="finding" id="n18">
+      <div class="finding-icon" style="background:#7C3AED"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 7l-3 6a3 3 0 0 0 6 0l-3-6zM19 7l-3 6a3 3 0 0 0 6 0l-3-6zM5 7h4M15 7h4M7 21h10"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#7C3AED">18</span><a href="https://www.timeshighereducation.com/news/universities-push-ai-firms-be-more-transparent-costs" target="_blank" rel="noopener">Universidades británicas piden a proveedores de IA transparencia en precios, uso y datos</a></h3>
+        <ul class="resumen-list">
+          <li>Documento &quot;A call to suppliers: governance and cost control for generative AI in education and research&quot;.</li>
+          <li>Exige información clara sobre derechos de servicio, estructuras de precios, métricas de uso y mecanismos de cobro.</li>
+          <li>Pide datos de uso detallados para controlar presupuestos y evitar escaladas de costos no controladas o pagar dos veces por capacidades superpuestas.</li>
+          <li>Incluye expectativas sobre cambios de modelo, controles de datos, interoperabilidad y opciones para cambiar de proveedor.</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> La sostenibilidad financiera de la IA entra en la agenda junto con aprendizaje y medio ambiente.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Gobernanza / Contratación de tecnología</div>
+        <div><b>Fuente:</b> Jisc, con apoyo de Universities UK, GuildHE y Association of Colleges</div>
+        <div><b>Fecha:</b> Noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKwAAACsAQAAAADOSnp1AAAB4ElEQVR4XrVXsY3kQAzjHDaXOtj+y3IHVAV8ULPJAZscwHdiQwFNUxQ1PsKXa36+VYE/luecgzM9OOiZ01v4I8h3Ji8IAx1hOOzRbCGC/YM5BscpFB6gXEhh+2oT7tPF7i2EePt68J6C0Hgmh/1CadAogE2c4hYivA8b4K8+uxDBhiQR9A0kdQsR7JcFkWCfcKWZhjKaQGJRFIgqsQDTj/DGwrFIiVz0SmkCFe0N4xcJ+SHVS5ouIS1loLanIU2qinU9Qu0XKMT7rLcLDQdVg7Y3nhBvmrVltkGwDU1pQtRFNWRVqQqV0ftnwe1q4N14nvNMKr9hRczWbxDKPa3QzK/5LESBUG2q5PQ2mLspeXaSetvMdrdpbzuR8/fO5Sdpad4LnvHJ5okJ782S+yGHDY/7R4/VOzc7DlftyJiz4yrGm17wO+yw03er5TSpxdWOvqMlNzuLuO0k7UUplSd293XhXZq2YHAujWdI00Zp13Mmv6/UKtBaWHRvtxS2yXqCjOuV5lHNYH/OVbeRe8Ky7BnszY+q7aVlsWtSvPfM80nxjUTldoO1cJj4DR79YA6+7vGYh3XUD9ib5BG9L/Y03lBz3gj+N6zee5bdY6ylsUIR3nciF9Hms1Fi/j7/8b/4H9Gmsg9RCWseAAAAAElFTkSuQmCC" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.timeshighereducation.com/news/universities-push-ai-firms-be-more-transparent-costs" target="_blank" rel="noopener">www.timeshighereducation.com/news/universities-push-ai-firms-be-more-transparent-costs</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-title" style="background:#0369A1"><span class="dot"></span> RECURSOS ABIERTOS</div>
+  <div class="findings">
+    <div class="finding" id="n19">
+      <div class="finding-icon" style="background:#0369A1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+      <div>
+        <h3><span class="num-badge" style="background:#0369A1">19</span><a href="https://www.unesco.org/en/articles/ai-answers-you-decide-unesco-launches-new-media-and-information-literacy-curriculum" target="_blank" rel="noopener">UNESCO publica &quot;AI Answers. You Decide&quot;, guía para enseñar alfabetización mediática e informacional en entornos con IA</a></h3>
+        <ul class="resumen-list">
+          <li>Guía complementaria al Currículo de Alfabetización Mediática e Informacional (AMI) de UNESCO.</li>
+          <li>Ofrece actividades prácticas para evaluar contenido generado por IA, reconocer sesgos y comprender algoritmos.</li>
+          <li>Enfatiza pensamiento crítico, derechos humanos, toma de decisiones informada y preservación de la agencia humana.</li>
+          <li>Fue presentada en la Semana Mundial de la AMI 2026 (24–31 de octubre).</li>
+        </ul>
+        <p class="relevancia"><strong>Relevancia:</strong> Recurso abierto de un organismo internacional para integrar competencias críticas frente a la IA.</p>
+      </div>
+      <div class="meta">
+        <div><b>Categoría:</b> Recursos abiertos / Alfabetización en IA</div>
+        <div><b>Fuente:</b> UNESCO</div>
+        <div><b>Fecha:</b> 10 de noviembre de 2026</div>
+      </div>
+      <div class="qr-box">
+        <img class="qr-img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALwAAAC8AQAAAADqMvkGAAACWUlEQVR4Xr2YUY7cMAxD6cH8SzfI/Y+VG1AnUPGULdCP3X4M1BrIBHAGViyKpJzT+nbU6/t56YMHdc4pZZ6syqrKLKY+Wernt+p2qG5LwZ9KF1O7MeqoypKi7ryS3NX5KCV/zW7klaGjy1Kq5r8fpP2nGO950KztlO505XaMl6J583KprbSuZmpzH4e3B40/B1OLuVLPcIfdlkPhmdiMwdIhOdpSm2jE243RDjta3bOHCNBYzpWtjjB3d4ebKtvdR3dHAAgjgJ+d7eLRYh8sTcJsB6mLVTzmpd1cYVIWQQnsxmADbhGAyp2gvRuDakUQGVNj0UHyVvnBDppVg6QZvixj/laf69ajKRXICOyoTb1Stx4SQhKyNRW8jMfUbNgaDUGxuDbxeONNBxM0tzRCn73q56RlVPfhN4PqXc3VK2gTjq6563YBeK161Kvgne6Hf9aZ/iRyta6MCSK5yCEVBSN7FfMXpFa2MpJwl9KOXO2vxjtgCJUb0WiV4Puqlgz9Hn9CcUfsd+vq+FLR/cCTpn2LFCRZ3Mc7UKmK9LHOdLy6s7bxwMBDARNHsaizZTxEt+Op3KCEm4nVGG/pqp5zwdMtWnGhW4t4QLqpXpb/7YW0DZsx8O4Rc8jx0ATa78agA326XDrEr95nVUu+hGpqiWge/VqOMU36NCNf+/kH/jGHWFUpsI5GErf9A52CdvgH/gf8+OEq5tOuT9+AHo7zIsabMZ4z56WSL6fy6dyXNXHO/T6ca/mR8x7Ob3Jw8OBwNkkbLGL5PPjS4UvJ2AbQPzzJVf84/+G7zy858+kp0a72qQAAAABJRU5ErkJggg==" alt="Código QR hacia la fuente" width="88" height="88">
+        <a class="qr-link" href="https://www.unesco.org/en/articles/ai-answers-you-decide-unesco-launches-new-media-and-information-literacy-curriculum" target="_blank" rel="noopener">www.unesco.org/en/articles/ai-answers-you-decide-unesco-launches-new-media-and-information-literacy-curriculum</a>
+      </div>
+    </div>
+  </div>
+  <div class="section-title" style="background:#334155"><span class="dot"></span> EVENTOS DE DICIEMBRE Y ENERO</div>
+  <div class="events">
+    <p class="intro">Solo eventos que aún no han ocurrido desde el 4 de diciembre de 2026. Horas en hora de Bogotá, salvo indicación contraria.</p>
+    <div class="table-wrap" role="region" aria-label="Eventos" tabindex="0"><table class="ev-table"><thead><tr><th scope="col">Fecha</th><th scope="col">Evento</th><th scope="col">Formato y hora</th><th scope="col">Costo</th><th scope="col">Inscripción</th></tr></thead>
+      <tbody>
+        <tr class="ev-group"><th colspan="5" scope="colgroup">Diciembre de 2026</th></tr>
+        <tr>
+          <td class="ev-date">6 al 8 de diciembre</td>
+          <td><strong>3rd International Conference on Artificial Intelligence and Teacher Education (ICAITE 2026)</strong><div class="ev-org">Asia Society of Researchers</div><div class="ev-note">Dirección de sitio web: <a href="https://allai.events/event/3rd-international-conference-on-artificial-intelligence-and-teacher-education-icaite-2026" target="_blank" rel="noopener">allai.events/event/3rd-international-conference-on-artificial-intelligence-and-teacher-education-icaite-2026</a></div></td>
+          <td>En línea, en inglés. 10:00–18:00 hora de Singapur (21:00–05:00 hora Bogotá)</td>
+          <td>De pago</td>
+          <td class="ev-reg"><a href="https://allai.events/event/3rd-international-conference-on-artificial-intelligence-and-teacher-education-icaite-2026" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+        <tr>
+          <td class="ev-date">8 de diciembre</td>
+          <td><strong>Webinar «AI as Crisis» (serie Exploring AI and Education)</strong><div class="ev-org">Lehigh University, College of Education</div><div class="ev-note">Dirección de sitio web: <a href="https://ed.lehigh.edu/events/2026/webinar-series-exploring-ai-and-education-opportunities-tools-and-crisis" target="_blank" rel="noopener">ed.lehigh.edu/events/2026/webinar-series-exploring-ai-and-education-opportunities-tools-and-crisis</a></div></td>
+          <td>Zoom, con registro. 19:00–20:00 hora Bogotá. Grabación posterior en YouTube</td>
+          <td>Gratuito</td>
+          <td class="ev-reg"><a href="https://ed.lehigh.edu/events/2026/webinar-series-exploring-ai-and-education-opportunities-tools-and-crisis" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+        <tr>
+          <td class="ev-date">10 de diciembre</td>
+          <td><strong>Panel «IA, gobernanza y regulación económica» (Charlas IDIA 2026)</strong><div class="ev-org">Universidad de Chile, Iniciativa de Datos e IA (IDIA)</div><div class="ev-note">Dirección de sitio web: <a href="https://www.fcfm.uchile.cl/agenda/247970/charlas-idia-2026-panel-ia-gobernanza-y-regulacion-economica" target="_blank" rel="noopener">www.fcfm.uchile.cl/agenda/247970/charlas-idia-2026-panel-ia-gobernanza-y-regulacion-economica</a></div></td>
+          <td>Presencial, Santiago. 13:00 hora de Chile (11:00 hora Bogotá)</td>
+          <td>Confirmar costo en la página</td>
+          <td class="ev-reg"><a href="https://www.fcfm.uchile.cl/agenda/247970/charlas-idia-2026-panel-ia-gobernanza-y-regulacion-economica" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+        <tr>
+          <td class="ev-date">10 de diciembre</td>
+          <td><strong>K-12 Essentials Forum «Preparing Teachers for an AI-Heavy World»</strong><div class="ev-org">Education Week</div><div class="ev-note">Dirección de sitio web: <a href="https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world" target="_blank" rel="noopener">www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world</a></div></td>
+          <td>Virtual. 14:00–16:30 hora Bogotá. Útil para programas de formación de maestros</td>
+          <td>Gratuito</td>
+          <td class="ev-reg"><a href="https://www.edweek.org/events/k-12-essentials-forum/preparing-teachers-for-an-ai-heavy-world" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+        <tr>
+          <td class="ev-date">15 de diciembre</td>
+          <td><strong>Webinar «How AI Is Transforming Education at the Tepper School of Business»</strong><div class="ev-org">Carnegie Mellon University (Tepper) y Clear Admit</div><div class="ev-note">Dirección de sitio web: <a href="https://www.clearadmit.com/2026/11/tepper-ai-mba-education-webinar-december-2026/" target="_blank" rel="noopener">www.clearadmit.com/2026/11/tepper-ai-mba-education-webinar-december-2026/</a></div></td>
+          <td>Zoom, con registro. 12:00–13:00 hora Bogotá</td>
+          <td>Confirmar costo en la página</td>
+          <td class="ev-reg"><a href="https://www.clearadmit.com/2026/11/tepper-ai-mba-education-webinar-december-2026/" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+        <tr>
+          <td class="ev-date">17 de diciembre</td>
+          <td><strong>Seminario «¡IA Estamos! Inteligencia artificial socialmente inteligente»</strong><div class="ev-org">Universidad de Chile, Facultad de Ciencias Físicas y Matemáticas</div><div class="ev-note">Dirección de sitio web: <a href="https://www.fcfm.uchile.cl/agenda/248139/seminario-ia-estamos-inteligencia-artificial-socialmente-inteligente" target="_blank" rel="noopener">www.fcfm.uchile.cl/agenda/248139/seminario-ia-estamos-inteligencia-artificial-socialmente-inteligente</a></div></td>
+          <td>Presencial, Santiago. 10:00 hora de Chile (08:00 hora Bogotá)</td>
+          <td>Confirmar costo en la página</td>
+          <td class="ev-reg"><a href="https://www.fcfm.uchile.cl/agenda/248139/seminario-ia-estamos-inteligencia-artificial-socialmente-inteligente" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+        <tr class="ev-group"><th colspan="5" scope="colgroup">Enero de 2027</th></tr>
+        <tr>
+          <td class="ev-date">11 al 16 de enero de 2027</td>
+          <td><strong>Diálogo regional sobre IA en la educación superior (Congreso Futuro 2027)</strong><div class="ev-org">UNESCO – Observatorio de IA en Educación para América Latina y el Caribe</div><div class="ev-note">Dirección de sitio web: <a href="https://utec.edu.uy/es/estudiar-en-el-exterior/webinar-la-inteligencia-artificial-en-la-educacion-superior-retos-y-oportunidades/" target="_blank" rel="noopener">utec.edu.uy/es/estudiar-en-el-exterior/webinar-la-inteligencia-artificial-en-la-educacion-superior-retos-y-oportunidades/</a></div></td>
+          <td>Presencial, Santiago de Chile</td>
+          <td>Confirmar costo en la página</td>
+          <td class="ev-reg"><a href="https://utec.edu.uy/es/estudiar-en-el-exterior/webinar-la-inteligencia-artificial-en-la-educacion-superior-retos-y-oportunidades/" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+        <tr>
+          <td class="ev-date">12 de enero de 2027</td>
+          <td><strong>Panel de cierre de la serie Exploring AI and Education</strong><div class="ev-org">Lehigh University</div><div class="ev-note">Dirección de sitio web: <a href="https://ed.lehigh.edu/events/2026/webinar-series-exploring-ai-and-education-opportunities-tools-and-crisis" target="_blank" rel="noopener">ed.lehigh.edu/events/2026/webinar-series-exploring-ai-and-education-opportunities-tools-and-crisis</a></div></td>
+          <td>Zoom. 19:00 hora Bogotá</td>
+          <td>Gratuito</td>
+          <td class="ev-reg"><a href="https://ed.lehigh.edu/events/2026/webinar-series-exploring-ai-and-education-opportunities-tools-and-crisis" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+        <tr class="ev-group"><th colspan="5" scope="colgroup">Bajo demanda</th></tr>
+        <tr>
+          <td class="ev-date">Hasta el 11 de febrero de 2027</td>
+          <td><strong>AI in Education Conference</strong><div class="ev-org">Magna Publications / The Teaching Professor</div><div class="ev-note">Dirección de sitio web: <a href="https://www.magnapubs.com/ai-in-education-conference/" target="_blank" rel="noopener">www.magnapubs.com/ai-in-education-conference/</a></div></td>
+          <td>Virtual, presentaciones grabadas</td>
+          <td>De pago</td>
+          <td class="ev-reg"><a href="https://www.magnapubs.com/ai-in-education-conference/" target="_blank" rel="noopener">Ver evento</a></td>
+        </tr>
+      </tbody></table></div>
+  </div>
+  <div class="footer">
+    <div class="ideas">
+      <h4>Ideas clave del mes</h4>
+        <div class="idea-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><span>La validez de la evaluación frente a la IA pasó a la agenda de los reguladores.</span></div>
+        <div class="idea-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><span>La evidencia causal muestra que el efecto depende del diseño pedagógico.</span></div>
+        <div class="idea-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg><span>Las universidades líderes pasan de experimentos por curso a marcos institucionales, estructuras de gobierno dedicadas, políticas por asignatura y rediseños de programas completos.</span></div>
+    </div>
+    <div class="why">
+      <h4 style="color:#fff;">¿Por qué importa?</h4>
+      <p>Estos hallazgos orientan decisiones institucionales informadas para aprovechar el potencial de la IA y minimizar riesgos académicos, éticos y pedagógicos.</p>
+      <div class="why-cta">¡Explora, infórmate y compara! Escanea los códigos QR para ampliar cada hallazgo.</div>
+    </div>
+    <div class="cats">
+      <h4>Secciones</h4>
+        <div class="cat-row"><span class="cat-swatch" style="background:#4F46E5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span><span>Qué están haciendo las universidades líderes</span></div>
+        <div class="cat-row"><span class="cat-swatch" style="background:#B45309"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.4 8.7 8 11 4.6-2.3 8-6 8-11V5l-8-3z"/><path d="M9 12l2 2 4-4"/></svg></span><span>Evaluación e integridad académica</span></div>
+        <div class="cat-row"><span class="cat-swatch" style="background:#16A34A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/></svg></span><span>Investigación y evidencia</span></div>
+        <div class="cat-row"><span class="cat-swatch" style="background:#0F766E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span><span>Estudiantes</span></div>
+        <div class="cat-row"><span class="cat-swatch" style="background:#4D7C0F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg></span><span>Formación docente y marcos de competencia</span></div>
+        <div class="cat-row"><span class="cat-swatch" style="background:#7C3AED"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 7l-3 6a3 3 0 0 0 6 0l-3-6zM19 7l-3 6a3 3 0 0 0 6 0l-3-6zM5 7h4M15 7h4M7 21h10"/></svg></span><span>Gobernanza y políticas públicas</span></div>
+        <div class="cat-row"><span class="cat-swatch" style="background:#0369A1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span>Recursos abiertos</span></div>
+        <div class="cat-row"><span class="cat-swatch" style="background:#334155"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><span>Eventos de diciembre y enero</span></div>
+    </div>
+  </div>
+  <div class="bottom-note">Vigía IA Gen — documento interno de circulación entre colegas. Fuente base: informe Vigía IAgen, Universidad de los Andes — DIDACTA / Conecta-TE.</div>
+</div>
